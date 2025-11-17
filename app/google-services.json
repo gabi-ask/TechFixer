@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "50767106569",
+    "project_id": "techfixer",
+    "storage_bucket": "techfixer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50767106569:android:e76983f8345fe7b26e9ed8",
+        "android_client_info": {
+          "package_name": "com.example.techfixer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWcKG3PjyB82ofWSkAkvSnZt_bBnHjoK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
